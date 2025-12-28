@@ -1,0 +1,19 @@
+{
+  "name": "chatbot-gimini-antigration",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google-cloud/dialogflow": "^7.4.0",
+    "@google/generative-ai": "^0.24.1",
+    "dialogflow-fulfillment": "^0.5.0",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
